@@ -1,0 +1,6 @@
+@TuckShop.API_HostAddress = http://localhost:5075
+
+GET {{TuckShop.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

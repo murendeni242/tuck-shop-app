@@ -1,0 +1,333 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|solutionrelative:tuckshop.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.domain\\entities\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|solutionrelative:tuckshop.domain\\entities\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBA9D62-F44D-4C00-BA0C-D6CAF5466B0C}|TuckShop.Infrastructure\\TuckShop.Infrastructure.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBBA9D62-F44D-4C00-BA0C-D6CAF5466B0C}|TuckShop.Infrastructure\\TuckShop.Infrastructure.csproj|solutionrelative:tuckshop.infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.domain\\entities\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|solutionrelative:tuckshop.domain\\entities\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|solutionrelative:tuckshop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|solutionrelative:tuckshop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|solutionrelative:tuckshop.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBA9D62-F44D-4C00-BA0C-D6CAF5466B0C}|TuckShop.Infrastructure\\TuckShop.Infrastructure.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBBA9D62-F44D-4C00-BA0C-D6CAF5466B0C}|TuckShop.Infrastructure\\TuckShop.Infrastructure.csproj|solutionrelative:tuckshop.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|solutionrelative:tuckshop.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|solutionrelative:tuckshop.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A162F9DF-AC8E-45D4-89F2-A4D19A36803C}|TuckShop.Application\\TuckShop.Application.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.application\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A162F9DF-AC8E-45D4-89F2-A4D19A36803C}|TuckShop.Application\\TuckShop.Application.csproj|solutionrelative:tuckshop.application\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|solutionrelative:tuckshop.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.api\\tuckshop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|solutionrelative:tuckshop.api\\tuckshop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|solutionrelative:tuckshop.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A162F9DF-AC8E-45D4-89F2-A4D19A36803C}|TuckShop.Application\\TuckShop.Application.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.application\\tuckshop.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A162F9DF-AC8E-45D4-89F2-A4D19A36803C}|TuckShop.Application\\TuckShop.Application.csproj|solutionrelative:tuckshop.application\\tuckshop.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A162F9DF-AC8E-45D4-89F2-A4D19A36803C}|TuckShop.Application\\TuckShop.Application.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.application\\security\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A162F9DF-AC8E-45D4-89F2-A4D19A36803C}|TuckShop.Application\\TuckShop.Application.csproj|solutionrelative:tuckshop.application\\security\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.domain\\entities\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|solutionrelative:tuckshop.domain\\entities\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F548837D-3B6E-46AE-AB9F-1399F7271513}|TuckShop.Domain\\TuckShop.Domain.csproj|solutionrelative:tuckshop.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|c:\\users\\user\\source\\repos\\client\\tuckshop.api\\backend\\tuckshop.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA862B58-4853-4AD4-BF1D-D5BFAB556B02}|TuckShop.API\\TuckShop.API.csproj|solutionrelative:tuckshop.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TuckShop.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TuckShop.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAswC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T19:46:45.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Program.cs",
+              "RelativeDocumentMoniker": "TuckShop.API\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Program.cs",
+              "RelativeToolTip": "TuckShop.API\\Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T19:44:07.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "TuckShop.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "TuckShop.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAgwD4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T05:31:28.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\OrderResponseDto.cs",
+              "RelativeDocumentMoniker": "TuckShop.Domain\\Entities\\OrderResponseDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\OrderResponseDto.cs",
+              "RelativeToolTip": "TuckShop.Domain\\Entities\\OrderResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T02:42:38.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\OrderItemDto.cs",
+              "RelativeDocumentMoniker": "TuckShop.Domain\\Entities\\OrderItemDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\OrderItemDto.cs",
+              "RelativeToolTip": "TuckShop.Domain\\Entities\\OrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T02:19:53.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "TuckShop.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "TuckShop.Infrastructure\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAiwDkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T05:29:36.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "TuckShop.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "TuckShop.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T16:05:59.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "TuckShop.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "TuckShop.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:36:00.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "TuckShop.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "TuckShop.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T16:13:16.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "TuckShop.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "TuckShop.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:34:41.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Application\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "TuckShop.Application\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Application\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "TuckShop.Application\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T05:28:41.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TuckShop.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\appsettings.json",
+              "RelativeToolTip": "TuckShop.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-18T19:37:20.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "TuckShop.Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "TuckShop.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T16:21:45.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TuckShop.API.http",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\TuckShop.API.http",
+              "RelativeDocumentMoniker": "TuckShop.API\\TuckShop.API.http",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\TuckShop.API.http",
+              "RelativeToolTip": "TuckShop.API\\TuckShop.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-20T18:02:59.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Application\\Security\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "TuckShop.Application\\Security\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Application\\Security\\PasswordHasher.cs",
+              "RelativeToolTip": "TuckShop.Application\\Security\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T19:45:32.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TuckShop.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Application\\TuckShop.Application.csproj",
+              "RelativeDocumentMoniker": "TuckShop.Application\\TuckShop.Application.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Application\\TuckShop.Application.csproj",
+              "RelativeToolTip": "TuckShop.Application\\TuckShop.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-18T19:34:30.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\ProductDto.cs",
+              "RelativeDocumentMoniker": "TuckShop.Domain\\Entities\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\ProductDto.cs",
+              "RelativeToolTip": "TuckShop.Domain\\Entities\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T19:04:37.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "TuckShop.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "TuckShop.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T16:26:33.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "TuckShop.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Client\\TuckShop.API\\backend\\TuckShop.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "TuckShop.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T19:01:52.921Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

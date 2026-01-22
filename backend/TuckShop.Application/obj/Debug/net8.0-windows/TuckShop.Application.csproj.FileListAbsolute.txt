@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\bin\Debug\net8.0-windows\TuckShop.Application.deps.json
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\bin\Debug\net8.0-windows\TuckShop.Application.dll
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\bin\Debug\net8.0-windows\TuckShop.Application.pdb
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\bin\Debug\net8.0-windows\TuckShop.Domain.dll
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\bin\Debug\net8.0-windows\TuckShop.Domain.pdb
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.Application.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.Application.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.Application.AssemblyInfo.cs
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.520547EB.Up2Date
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.Application.dll
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\refint\TuckShop.Application.dll
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\TuckShop.Application.pdb
+C:\Users\User\source\repos\Client\TuckShop.API\TuckShop.Application\obj\Debug\net8.0-windows\ref\TuckShop.Application.dll
