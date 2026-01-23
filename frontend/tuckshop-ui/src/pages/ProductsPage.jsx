@@ -12,7 +12,10 @@ import {
   Select,
   MenuItem,
   Box,
-  Badge, // ✅ ADD THIS
+  Badge,
+  Paper,
+  TextField,
+  Pagination,
 } from "@mui/material";
 import { useNavigate } from "react-router-dom";
 import { logout, getUserRole } from "../utils/auth";
@@ -20,10 +23,13 @@ import { useCart } from "../context/CartContext";
 
 const ProductsPage = () => {
   const [products, setProducts] = useState([]);
+  const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(false);
-
-  // 🔹 Category filter state
   const [category, setCategory] = useState("All");
+  const [search, setSearch] = useState("");
+
+  const [page, setPage] = useState(1);
+  const itemsPerPage = 8; // adjust per page
 
   const [openForm, setOpenForm] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(null);
@@ -37,15 +43,23 @@ const ProductsPage = () => {
 
   const navigate = useNavigate();
   const role = getUserRole();
-
-  // ✅ GET cartItems ALSO
   const { addToCart, cartItems } = useCart();
 
-  // 🔹 Filtered products logic
-  const filteredProducts =
-    category === "All"
-      ? products
-      : products.filter((p) => p.category === category);
+  // Filter products by category & search
+  const filteredProducts = products
+    .filter((p) => (category === "All" ? true : p.categoryName === category))
+    .filter(
+      (p) =>
+        p.name.toLowerCase().includes(search.toLowerCase()) ||
+        p.categoryName.toLowerCase().includes(search.toLowerCase())
+    );
+
+  // Pagination logic
+  const pageCount = Math.ceil(filteredProducts.length / itemsPerPage);
+  const paginatedProducts = filteredProducts.slice(
+    (page - 1) * itemsPerPage,
+    page * itemsPerPage
+  );
 
   const showNotification = (message, severity) => {
     setNotification({ open: true, message, severity });
@@ -55,7 +69,7 @@ const ProductsPage = () => {
     setLoading(true);
     try {
       const res = await axiosClient.get("/products");
-      setProducts(res.data);
+      setProducts(res.data ?? []);
     } catch {
       showNotification("Failed to load products", "error");
     } finally {
@@ -63,7 +77,17 @@ const ProductsPage = () => {
     }
   };
 
+  const loadCategories = async () => {
+    try {
+      const res = await axiosClient.get("/categories");
+      setCategories(res.data ?? []);
+    } catch {
+      showNotification("Failed to load categories", "error");
+    }
+  };
+
   useEffect(() => {
+    loadCategories();
     loadProducts();
   }, []);
 
@@ -84,7 +108,6 @@ const ProductsPage = () => {
 
   const handleDeleteConfirm = async () => {
     if (!productToDelete) return;
-
     try {
       await axiosClient.delete(`/products/${productToDelete.id}`);
       showNotification("Product deleted", "success");
@@ -119,69 +142,133 @@ const ProductsPage = () => {
   };
 
   return (
-    <Container sx={{ mt: 4 }}>
-      <Typography variant="h4" gutterBottom>
-        Products
-      </Typography>
-
-      {/* 🔹 TOP ACTION BAR */}
-      <Box sx={{ display: "flex", gap: 2, mb: 2 }}>
-        {/* Category Filter */}
-        <Select
-          value={category}
-          onChange={(e) => setCategory(e.target.value)}
-          size="small"
+    <Container maxWidth="lg" sx={{ mt: 5, mb: 5 }}>
+      {/* Top bar */}
+      <Paper sx={{ p: 3, mb: 4 }}>
+        <Box
+          sx={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            flexWrap: "wrap",
+            gap: 2,
+          }}
         >
-          <MenuItem value="All">All</MenuItem>
-          <MenuItem value="Snacks">Snacks</MenuItem>
-          <MenuItem value="Drinks">Drinks</MenuItem>
-        </Select>
+          <Typography variant="h4" fontWeight={600}>
+            Products
+          </Typography>
 
-        {/* ✅ CUSTOMER: VIEW CART */}
-        {role === "Customer" && (
-          <Badge badgeContent={cartItems.length} color="primary">
-            <Button
-              variant="outlined"
-              onClick={() => navigate("/checkout")}
+          <Box sx={{ display: "flex", gap: 2, flexWrap: "wrap" }}>
+            {/* Category Filter */}
+            <Select
+              value={category}
+              onChange={(e) => setCategory(e.target.value)}
+              size="small"
+              sx={{ minWidth: 180 }}
             >
-              View Cart
+              <MenuItem value="All">All Categories</MenuItem>
+              {categories.map((cat) => (
+                <MenuItem key={cat.id} value={cat.name}>
+                  {cat.name}
+                </MenuItem>
+              ))}
+            </Select>
+
+            {/* Search Bar */}
+            <TextField
+              size="small"
+              placeholder="Search by name or category"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+            />
+
+            {/* Customer: View Cart */}
+            {role === "Customer" && (
+              <Badge badgeContent={cartItems.length} color="primary">
+                <Button onClick={() => navigate("/checkout")}>
+                  View Cart
+                </Button>
+              </Badge>
+            )}
+
+            {/* Admin: Add Product */}
+            {role === "Admin" && (
+              <Button variant="contained" onClick={handleCreate}>
+                Add Product
+              </Button>
+            )}
+
+            {/* Logout */}
+            <Button variant="outlined" color="error" onClick={handleLogout}>
+              Logout
             </Button>
-          </Badge>
-        )}
+          </Box>
+        </Box>
+      </Paper>
 
-        {/* ADMIN ONLY */}
-        {role === "Admin" && (
-          <Button variant="contained" onClick={handleCreate}>
-            Add Product
-          </Button>
-        )}
-      </Box>
+      {/* Product Table */}
+      <Paper sx={{ p: 3 }}>
+        {loading ? (
+          <Box
+            sx={{
+              display: "flex",
+              justifyContent: "center",
+              minHeight: 300,
+            }}
+          >
+            <CircularProgress />
+          </Box>
+        ) : (
+          <>
+            <ProductTable
+              products={paginatedProducts}
+              onAddToCart={role === "Customer" ? addToCart : undefined}
+              onEdit={role === "Admin" ? handleEdit : undefined}
+              onDelete={role === "Admin" ? handleDeleteClick : undefined}
+              role={role}
+            />
 
-      {loading ? (
-        <CircularProgress />
-      ) : (
-        <ProductTable
-          products={filteredProducts}
-          onAddToCart={addToCart}
-          onEdit={role === "Admin" ? handleEdit : undefined}
-          onDelete={role === "Admin" ? handleDeleteClick : undefined}
-        />
+            {/* Pagination */}
+            {pageCount > 1 && (
+              <Box
+                sx={{
+                  display: "flex",
+                  justifyContent: "center",
+                  mt: 2,
+                }}
+              >
+                <Pagination
+                  count={pageCount}
+                  page={page}
+                  onChange={(e, value) => setPage(value)}
+                  color="primary"
+                />
+              </Box>
+            )}
+          </>
+        )}
+      </Paper>
+
+      {/* 🔐 ADMIN ONLY COMPONENTS */}
+      {role === "Admin" && (
+        <>
+          <ProductForm
+            open={openForm}
+            onClose={() => setOpenForm(false)}
+            onSubmit={handleSubmit}
+            product={selectedProduct}
+          />
+
+          <DeleteConfirmDialog
+            open={deleteDialogOpen}
+            onClose={() => setDeleteDialogOpen(false)}
+            onConfirm={handleDeleteConfirm}
+            itemName={productToDelete?.name}
+          />
+        </>
       )}
 
-      <ProductForm
-        open={openForm}
-        onClose={() => setOpenForm(false)}
-        onSubmit={handleSubmit}
-        product={selectedProduct}
-      />
-
-      <DeleteConfirmDialog
-        open={deleteDialogOpen}
-        onClose={() => setDeleteDialogOpen(false)}
-        onConfirm={handleDeleteConfirm}
-        itemName={productToDelete?.name}
-      />
-
+      {/* Notifications */}
       <Notification
         open={notification.open}
         message={notification.message}
@@ -190,15 +277,6 @@ const ProductsPage = () => {
           setNotification((prev) => ({ ...prev, open: false }))
         }
       />
-
-      <Button
-        sx={{ mt: 3 }}
-        variant="outlined"
-        color="error"
-        onClick={handleLogout}
-      >
-        Logout
-      </Button>
     </Container>
   );
 };
