@@ -1,73 +1,100 @@
 import { useEffect, useState } from "react";
 import {
-  Button,
   Dialog,
-  DialogActions,
-  DialogContent,
   DialogTitle,
+  DialogContent,
+  DialogActions,
+  Button,
   TextField,
-  Stack
+  Select,
+  MenuItem,
+  Box,
+  InputLabel,
+  FormControl,
 } from "@mui/material";
-
-const emptyProduct = {
-  id: 0,
-  name: "",
-  description: "",
-  price: "",
-  stockQuantity: "",
-  categoryId: ""
-};
+import axiosClient from "../api/axiosClient";
 
 const ProductForm = ({ open, onClose, onSubmit, product }) => {
-  const [form, setForm] = useState(emptyProduct);
+  const [form, setForm] = useState({
+    name: "",
+    price: "",
+    stockQuantity: "",
+    categoryId: "",
+  });
 
+  const [categories, setCategories] = useState([]);
+
+  /* Load categories for dropdown */
   useEffect(() => {
-    if (product) setForm(product);
+    const loadCategories = async () => {
+      try {
+        const res = await axiosClient.get("/categories");
+        setCategories(res.data ?? []);
+      } catch (err) {
+        console.error("Failed to load categories", err);
+      }
+    };
+
+    loadCategories();
+  }, []);
+
+  /* Populate form when editing */
+  useEffect(() => {
+    if (product) {
+      setForm({
+        name: product.name,
+        price: product.price,
+        stockQuantity: product.stockQuantity,
+        categoryId: product.categoryId,
+      });
+    } else {
+      setForm({
+        name: "",
+        price: "",
+        stockQuantity: "",
+        categoryId: "",
+      });
+    }
   }, [product]);
 
-  const handleChange = e => {
+  const handleChange = (e) => {
     const { name, value } = e.target;
-    setForm(prev => ({ ...prev, [name]: value }));
+    setForm((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = () => {
-    if (!form.name || !form.price || !form.stockQuantity || !form.categoryId) {
-      alert("Please fill all required fields");
-      return;
-    }
-    onSubmit(form);
+    onSubmit({
+      ...product,
+      ...form,
+      price: Number(form.price),
+      stockQuantity: Number(form.stockQuantity),
+      categoryId: Number(form.categoryId),
+    });
   };
 
   return (
-    <Dialog open={open} onClose={onClose} fullWidth>
+    <Dialog open={open} onClose={onClose} fullWidth maxWidth="sm">
       <DialogTitle>
-        {form.id ? "Edit Product" : "Add Product"}
+        {product ? "Edit Product" : "Add Product"}
       </DialogTitle>
 
       <DialogContent>
-        <Stack spacing={2} mt={1}>
+        <Box sx={{ display: "flex", flexDirection: "column", gap: 2, mt: 1 }}>
           <TextField
-            label="Name"
+            label="Product Name"
             name="name"
             value={form.name}
             onChange={handleChange}
-            required
+            fullWidth
           />
 
           <TextField
-            label="Description"
-            name="description"
-            value={form.description}
-            onChange={handleChange}
-          />
-
-          <TextField
-            label="Price"
+            label="Price (R)"
             name="price"
             type="number"
             value={form.price}
             onChange={handleChange}
-            required
+            fullWidth
           />
 
           <TextField
@@ -76,18 +103,26 @@ const ProductForm = ({ open, onClose, onSubmit, product }) => {
             type="number"
             value={form.stockQuantity}
             onChange={handleChange}
-            required
+            fullWidth
           />
 
-          <TextField
-            label="Category ID"
-            name="categoryId"
-            type="number"
-            value={form.categoryId}
-            onChange={handleChange}
-            required
-          />
-        </Stack>
+          {/* ✅ CATEGORY DROPDOWN */}
+          <FormControl fullWidth>
+            <InputLabel>Category</InputLabel>
+            <Select
+              name="categoryId"
+              value={form.categoryId}
+              label="Category"
+              onChange={handleChange}
+            >
+              {categories.map((cat) => (
+                <MenuItem key={cat.id} value={cat.id}>
+                  {cat.name}
+                </MenuItem>
+              ))}
+            </Select>
+          </FormControl>
+        </Box>
       </DialogContent>
 
       <DialogActions>
