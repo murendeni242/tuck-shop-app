@@ -1,52 +1,69 @@
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableContainer,
-  TableHead,
-  TableRow,
-  Paper,
-  Button,
-} from "@mui/material";
-import { getUserRole } from "../utils/auth";
+import React from "react";
+import { Table, TableHead, TableBody, TableRow, TableCell, Button, Typography } from "@mui/material";
+import { useCart } from "../context/CartContext";
 
-const ProductTable = ({ products, onEdit, onDelete, onAddToCart }) => {
-  const role = getUserRole(); // "Admin" or "Customer"
+const ProductTable = ({ products, onEdit, onDelete, onAddToCart, role }) => {
+  const { cartItems } = useCart();
+
+  const getQuantityInCart = (productId) => {
+    const item = cartItems.find((i) => i.id === productId);
+    return item ? item.quantity : 0;
+  };
+
+  const getStockColor = (qty) => {
+    if (qty === 0) return "red";
+    if (qty <= 5) return "orange";
+    return "green";
+  };
 
   return (
-    <TableContainer component={Paper}>
-      <Table>
-        <TableHead>
-          <TableRow>
-            <TableCell>Name</TableCell>
-            <TableCell>Category</TableCell>
-            <TableCell>Price</TableCell>
-            <TableCell>Stock</TableCell>
-            <TableCell align="right">Actions</TableCell>
-          </TableRow>
-        </TableHead>
+    <Table>
+      <TableHead>
+        <TableRow>
+          <TableCell>Name</TableCell>
+          <TableCell>Category</TableCell>
+          <TableCell>Price</TableCell>
+          <TableCell>Stock</TableCell>
+          <TableCell align="center">Actions</TableCell>
+        </TableRow>
+      </TableHead>
+      <TableBody>
+        {products.map((product) => {
+          const qty = getQuantityInCart(product.id);
+          const stockColor = getStockColor(product.stockQuantity);
 
-        <TableBody>
-          {products.map((product) => (
+          return (
             <TableRow key={product.id}>
               <TableCell>{product.name}</TableCell>
-              <TableCell>{product.category}</TableCell>
-              <TableCell>R {product.price}</TableCell>
-              <TableCell>{product.stockQuantity}</TableCell>
-
-              <TableCell align="right">
-                {/* ADMIN ACTIONS */}
+              <TableCell>{product.categoryName}</TableCell>
+              <TableCell>R{product.price.toFixed(2)}</TableCell>
+              <TableCell>
+                <Typography color={stockColor}>
+                  {product.stockQuantity === 0 ? "Out of Stock" : product.stockQuantity}
+                </Typography>
+              </TableCell>
+              <TableCell align="center">
+                {role === "Customer" && (
+                  <Button
+                    variant="contained"
+                    onClick={() => onAddToCart(product)}
+                    disabled={product.stockQuantity === 0 || qty >= product.stockQuantity}
+                  >
+                    Add to Cart {qty > 0 ? `(${qty})` : ""}
+                  </Button>
+                )}
                 {role === "Admin" && (
                   <>
                     <Button
-                      size="small"
+                      variant="outlined"
+                      color="primary"
                       onClick={() => onEdit(product)}
+                      sx={{ mr: 1 }}
                     >
                       Edit
                     </Button>
-
                     <Button
-                      size="small"
+                      variant="outlined"
                       color="error"
                       onClick={() => onDelete(product)}
                     >
@@ -54,24 +71,12 @@ const ProductTable = ({ products, onEdit, onDelete, onAddToCart }) => {
                     </Button>
                   </>
                 )}
-
-                {/* CUSTOMER ACTION */}
-                {role === "Customer" && (
-                  <Button
-                    variant="contained"
-                    size="small"
-                    disabled={product.stockQuantity === 0}
-                    onClick={() => onAddToCart(product)}
-                  >
-                    Add to Cart
-                  </Button>
-                )}
               </TableCell>
             </TableRow>
-          ))}
-        </TableBody>
-      </Table>
-    </TableContainer>
+          );
+        })}
+      </TableBody>
+    </Table>
   );
 };
 
