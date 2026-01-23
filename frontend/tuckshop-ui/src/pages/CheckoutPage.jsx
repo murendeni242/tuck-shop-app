@@ -6,14 +6,26 @@ import {
   ListItemText,
   Button,
   Divider,
+  Chip,
 } from "@mui/material";
 import axiosClient from "../api/axiosClient";
 import { useCart } from "../context/CartContext";
 import { useNavigate } from "react-router-dom";
 
 const CheckoutPage = () => {
-  const { cartItems, removeFromCart, clearCart, totalAmount, triggerOrderRefresh } = useCart();
+  const {
+    cartItems,
+    removeFromCart,
+    clearCart,
+    totalAmount,
+    triggerOrderRefresh,
+  } = useCart();
+
   const navigate = useNavigate();
+
+  const hasStockIssue = cartItems.some(
+    (item) => item.quantity > item.stockQuantity
+  );
 
   const handleCheckout = async () => {
     try {
@@ -25,19 +37,18 @@ const CheckoutPage = () => {
       await axiosClient.post("/orders", orderItems);
 
       clearCart();
-      triggerOrderRefresh(); // Notify OrderHistoryPage to refresh
+      triggerOrderRefresh();
       alert("✅ Order placed successfully!");
       navigate("/orders");
-    } catch (err) {
-      console.error(err);
-      alert("❌ Checkout failed (stock or auth issue)");
+    } catch {
+      alert("❌ Checkout failed due to stock issue");
     }
   };
 
   if (cartItems.length === 0) {
     return (
       <Container sx={{ mt: 4 }}>
-        <Typography variant="h5">Your cart is empty</Typography>
+        <Typography>Your cart is empty</Typography>
       </Container>
     );
   }
@@ -49,26 +60,24 @@ const CheckoutPage = () => {
       </Typography>
 
       <List>
-        {cartItems.map((item) => (
-          <ListItem
-            key={item.id}
-            secondaryAction={
-              <Button
-                color="error"
-                onClick={() => removeFromCart(item.id)}
-              >
+        {cartItems.map((item) => {
+          const stockError = item.quantity > item.stockQuantity;
+
+          return (
+            <ListItem key={item.id}>
+              <ListItemText
+                primary={`${item.name} x ${item.quantity}`}
+                secondary={`R ${(item.price * item.quantity).toFixed(2)}`}
+              />
+              {stockError && (
+                <Chip label="Stock issue" color="error" size="small" />
+              )}
+              <Button color="error" onClick={() => removeFromCart(item.id)}>
                 Remove
               </Button>
-            }
-          >
-            <ListItemText
-              primary={`${item.name} x ${item.quantity}`}
-              secondary={`R ${(
-                item.price * item.quantity
-              ).toFixed(2)}`}
-            />
-          </ListItem>
-        ))}
+            </ListItem>
+          );
+        })}
       </List>
 
       <Divider sx={{ my: 2 }} />
@@ -80,10 +89,17 @@ const CheckoutPage = () => {
       <Button
         variant="contained"
         sx={{ mt: 2 }}
+        disabled={hasStockIssue}
         onClick={handleCheckout}
       >
         Place Order
       </Button>
+
+      {hasStockIssue && (
+        <Typography color="error" sx={{ mt: 1 }}>
+          Fix stock issues before checkout
+        </Typography>
+      )}
     </Container>
   );
 };
