@@ -2,7 +2,7 @@
 
 A full-stack **Tuck Shop Management System** built with **ASP.NET Core Web API**, **SQL Server**, and **React + Material UI**.
 
-This project was built to demonstrate **modern enterprise architecture**, **clean API design**, and **scalable full-stack development practices**. It includes full CRUD operations for products, categories, users, and orders.
+This project is a full-stack Tuck Shop Management System that lets you manage products, categories, users, and orders. It’s built to showcase a clean API structure and easy-to-understand full-stack development.
 
 ---
 
@@ -11,11 +11,11 @@ This project was built to demonstrate **modern enterprise architecture**, **clea
 - **User Management** — Admin and Customer roles
 - **Product & Category Management** — Full CRUD operations
 - **Order Management** — Orders with individual order items
-- **RESTful API** — Fully documented with Swagger
 - **Frontend** — React 18, Material UI, Axios
-- **Clean Architecture** — Domain, Application, Infrastructure layers
 - **Database** — SQL Server with EF Core and migrations
-- **Seeded Data** — Default roles, categories, and sample products
+- The API is RESTful and comes with Swagger documentation for easy testing.
+- The project uses a clean architecture with separate Domain, Application, and Infrastructure layers.
+- The database comes with some default data, including roles, categories, and sample products, so you can start testing immediately."
 
 ---
 
@@ -37,7 +37,7 @@ This project uses **JWT-based authentication with role-based access** (manual im
 - **JWT** — Used by frontend (Axios) to authorize API requests.
 
 ✅ **Summary:**  
-Custom JWT authentication with role-based access; stateless and secure, without ASP.NET Identity.
+I implemented JWT authentication myself, including role-based access control. I didn’t use ASP.NET Identity, so the system remains simple and fully stateless.
 
 ---
 
