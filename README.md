@@ -1,0 +1,151 @@
+# 🛍️ Tuck Shop Management System
+
+A full-stack **Tuck Shop Management System** built with **ASP.NET Core Web API**, **SQL Server**, and **React + Material UI**.
+
+This project was built to demonstrate **modern enterprise architecture**, **clean API design**, and **scalable full-stack development practices**. It includes full CRUD operations for products, categories, users, and orders.
+
+---
+
+## 🚀 Features
+
+- **User Management** — Admin and Customer roles
+- **Product & Category Management** — Full CRUD operations
+- **Order Management** — Orders with individual order items
+- **RESTful API** — Fully documented with Swagger
+- **Frontend** — React 18, Material UI, Axios
+- **Clean Architecture** — Domain, Application, Infrastructure layers
+- **Database** — SQL Server with EF Core and migrations
+- **Seeded Data** — Default roles, categories, and sample products
+
+---
+
+## 🔐 Authentication
+
+This project uses **JWT-based authentication with role-based access** (manual implementation, no ASP.NET Identity).
+
+### How It Works
+
+- **AuthController** handles registration and login.
+- **Database-stored users** with **custom password hashing**.
+- **JWT tokens** include user ID, email, and role.
+- **Roles** are enforced via `[Authorize(Roles = "...")]`.
+
+### Endpoints
+
+- **Register** (`POST /register`) — Creates a new user with default "Customer" role.
+- **Login** (`POST /login`) — Returns a JWT for stateless authentication.
+- **JWT** — Used by frontend (Axios) to authorize API requests.
+
+✅ **Summary:**  
+Custom JWT authentication with role-based access; stateless and secure, without ASP.NET Identity.
+
+---
+
+## 🎥 Project Demo
+
+▶️ **Watch the full demo video:**  
+https://www.youtube.com/watch?v=mXMulD0hbfs
+
+The demo showcases:
+- ASP.NET Core Web API with Swagger
+- SQL Server + Entity Framework Core
+- React + Material UI frontend
+- Live CRUD operations across the system
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer     | Technology |
+|----------|------------|
+| Backend  | ASP.NET Core 7, EF Core, SQL Server |
+| Frontend | React 18, Material UI, Axios |
+| Tools    | Swagger, Vite, Visual Studio / VS Code |
+
+---
+
+## 📁 Project Structure
+
+TuckShopSolution/
+├── backend/
+│   ├── TuckShop.API
+│   ├── TuckShop.Application
+│   ├── TuckShop.Domain
+│   └── TuckShop.Infrastructure
+└── frontend/
+    └── tuckshop-ui
+
+---
+
+## ⚡ Getting Started
+
+### Prerequisites
+
+- .NET 7 SDK
+- SQL Server
+- Node.js & npm
+- Visual Studio or VS Code (recommended)
+
+---
+
+### 🔧 Backend Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/murendeni242/tuck-shop-app.git
+   cd tuck-shop-app/backend
+
+
+2. Restore dependencies
+    dotnet restore
+
+3. Update connection string
+    Edit TuckShop.API/appsettings.json:
+        "ConnectionStrings": {
+            "DefaultConnection": "Server=localhost;Database=TuckShopDb;Trusted_Connection=True;TrustServerCertificate=True"
+        }
+
+4. Apply migrations and seed database:
+    dotnet ef database update --project TuckShop.Infrastructure --startup-project TuckShop.API
+    dotnet run --project TuckShop.API
+
+
+5. Open Swagger to test endpoints:
+    https://localhost:{port}/swagger
+
+---
+
+### 🎨 Frontend Setup
+
+1. Navigate to frontend:
+    cd ../frontend/tuckshop-ui
+
+2. Install dependencies
+    npm install
+
+3. Start the React app:
+    npm run dev
+
+4. Open in browser:
+    http://localhost:5173
+
+---
+
+## ⚠️ Important Notes
+
+Ensure the backend API is running before starting the frontend
+
+Confirm the Axios baseURL matches the backend port:
+**src/api/axiosClient.js**
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+## 📌 Repository
+
+GitHub Repository:
+https://github.com/murendeni242/tuck-shop-app
