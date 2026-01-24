@@ -46,21 +46,15 @@ I implemented JWT authentication myself, including role-based access control. I 
 ▶️ **Watch the full demo video:**  
 https://www.youtube.com/watch?v=mXMulD0hbfs
 
-The demo showcases:
-- ASP.NET Core Web API with Swagger
-- SQL Server + Entity Framework Core
-- React + Material UI frontend
-- Live CRUD operations across the system
+The demo walks through the system, showing how the backend API works with Swagger, the SQL Server database, and the React frontend. You can try creating, updating, and deleting products, categories, and orders live.
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Layer     | Technology |
-|----------|------------|
-| Backend  | ASP.NET Core 7, EF Core, SQL Server |
-| Frontend | React 18, Material UI, Axios |
-| Tools    | Swagger, Vite, Visual Studio / VS Code |
+- **Backend:** ASP.NET Core 7 with EF Core and SQL Server
+- **Frontend:** React 18 with Material UI and Axios
+- **Tools:** Swagger, Vite, and either Visual Studio or VS Code"
 
 ---
 
