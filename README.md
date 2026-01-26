@@ -52,7 +52,7 @@ The demo walks through the system, showing how the backend API works with Swagge
 
 ## 🛠️ Tech Stack
 
-- **Backend:** ASP.NET Core 7 with EF Core and SQL Server
+- **Backend:** ASP.NET Core 8 with EF Core and SQL Server
 - **Frontend:** React 18 with Material UI and Axios
 - **Tools:** Swagger, Vite, and either Visual Studio or VS Code"
 
@@ -75,7 +75,7 @@ TuckShopSolution/
 
 ### Prerequisites
 
-- .NET 7 SDK
+- .NET 8 SDK
 - SQL Server
 - Node.js & npm
 - Visual Studio or VS Code (recommended)
